@@ -80,6 +80,7 @@ $k(T) = k_{ref}\,\exp\left[-\frac{E_a}{R}\left(\frac{1}{T} - \frac{1}{T_{ref}}\r
 $N = k\,t_{carga}$
 
 - Gas ideal:
+
 $$
 P = \bar{\rho}_g \frac{R}{M_{H_2}} T_H, \qquad \frac{1}{T_H} = \left\langle \frac{1}{T} \right\rangle_V, \qquad \rho_g(r,t) = \frac{P\,M_{H_2}}{R\,T(r,t)}
 $$
