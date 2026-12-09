@@ -121,5 +121,7 @@ Marque lo que corresponda:
 |  |  |  |  |
 
 a) Solo usé IA para escribir, depurar y documentar el código. Use Claude Opus 5.5
+
 b) Antes de este proyecto no me manejaba con el uso de GitHub ni había programado en Julia, por lo que el tener la IA como herramienta me permitió entender más rápido que comandos se necesitaban para conectar lo que yo programaba en visual studio code con GitHub, también contribuyó a poder programar de forma correcta las ecuaciones que yo sabía escribir a mano para que en cada nodo se aplicaran los cambios.
+
 c) La IA era bastante exacta, precisa y especifica con la información que me entregaba, si al preguntar se entregaba un prompt bien especifico sobre lo que se quería y esperaba recibir. Al iniciar el trabajo la IA se confundía con las carpetas de salida, me indicaba un código que guardaba los resultados en outputs/ y esa carpeta después descubrí que esta en .gitignore por lo que no se subían a GitHub. Para solucionarlos, cree dos carpetas nuevas, una llamada verificacion_F3 y otra llamada resultados_F4, estas carpetas si se podían guardar en GitHub.  
