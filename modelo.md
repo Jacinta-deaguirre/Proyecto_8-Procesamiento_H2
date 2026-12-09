@@ -33,3 +33,39 @@ Se agregan los siguientes supuestos:
 - La partícula está a la temperatura local del lecho.
 
 Entonces, lo que cambia entre el modelo original y el modelo LDF, es que deja de tener el supuesto de equilibrio instantáneo ($n_a = n_{eq}$).
+
+## 3. Ecuaciones
+- Isoterma de Dubinin-Astakhov modificada: 
+$n_{eq}(P,T) = n_0 \exp\left[-\left(\frac{RT}{\alpha + \beta T}\right)^{b}\left(\ln\frac{p_0}{P}\right)^{b}\right]$
+
+- Adsorción: 
+$\frac{\partial n_a}{\partial t} = k\left[n_{eq}(P,T) - n_a\right]$
+
+- Balance de masa: 
+$\varepsilon_b V\,\frac{d\overline{\rho}_g}{dt} = \dot{m} - (1-\varepsilon_b)\,\rho_s V M_{H_2}\,\frac{d\overline{n}_a}{dt}$
+
+- Balance de energía del lecho: 
+$\left[\rho_s(1-\varepsilon_b)\hat{c}_{ps} + \varepsilon_b\rho_g\hat{c}_{pg} + n_a\rho_s(1-\varepsilon_b)M_{H_2}\hat{c}_{vg}\right]\frac{\partial T}{\partial t} = \frac{k_{eff}}{r}\frac{\partial}{\partial r}\left(r\frac{\partial T}{\partial r}\right) + \rho_s(1-\varepsilon_b)\,\Delta H\,\frac{\partial n_a}{\partial t} + \frac{\max(\dot{m},0)}{V}\,\hat{c}_{pg}\left(T_{H_2} - T\right) + \varepsilon_b\,\frac{\partial P}{\partial t}$
+
+- Balance de energía de la pared:
+ $m_w\,\hat{c}_{pw}\,\frac{d\overline{T}_w}{dt} = \frac{k_w A_i\left(T(R_T) - \overline{T}_w\right)}{e/2} - A_o\left(\frac{e/2}{k_w} + \frac{1}{h}\right)^{-1}\left(\overline{T}_w - T_\infty\right)$
+
+- Cambio de entalpía:
+ $\Delta H = \alpha\left[\ln\left(\frac{n_0}{n_a}\right)\right]^{1/b}$
+
+- Condiciones iniciales y de borde:
+
+$n_a(r,0) = n_{eq}(P_0,T_0), \qquad T(r,0) = T_0$
+
+$\left.\frac{\partial T}{\partial r}\right|_{r=0} = 0$
+
+$k_{eff}\left.\frac{\partial T}{\partial r}\right|_{r=R_T} = k_w\,\frac{\overline{T}_w - T(R_T)}{e/2}$
+
+- Coeficiente de LDF: 
+$k = \frac{15\,D_{eff}}{R_p^2}$
+
+- Coeficiente LDF con Arrhenius: 
+$k(T) = k_{ref}\,\exp\left[-\frac{E_a}{R}\left(\frac{1}{T} - \frac{1}{T_{ref}}\right)\right]$
+
+- Número adimensional: 
+$N = k\,t_{carga}$
