@@ -81,6 +81,7 @@ $$
 Todos los casos cargan 21,08g en el mismo estanque de 2,49L, así que $\dot{m}$ = $21{,}08~\text{g}/t_{carga}$.
 
 *Tabla 2: tiempos de llenado*
+
 | Caso  | $t_{carga}$ (s) | $\dot{m}$ (kg/s) |
 |---|---|---|    
 |Test 13 | 1042 | $2{,}023\cdot10^{-5}$|
@@ -89,6 +90,7 @@ Todos los casos cargan 21,08g en el mismo estanque de 2,49L, así que $\dot{m}$ 
 |3 min | 180 | $1{,}17\cdot10^{-4}$ |
 
 *Tabla 3: valores de k analizados*
+
 |$k$ (1/s) | Pellet | Fuente |
 |---|---|---|
 |3 | 2 mm |Conradie et al. (2027) ($D_{eff} = 2\cdot10^{-7}$ m$^2$/s)|
@@ -98,13 +100,13 @@ Todos los casos cargan 21,08g en el mismo estanque de 2,49L, así que $\dot{m}$ 
 |$1{,}2\cdot10^{-3}$ | 10 cm | Hipotético (cota)| 
 
 ## 5. Métodos númericos
-Primero, para resolver el código, en el estanque solo consideramos que hay cambios radiales, para analizar estos cambios se utilizan $n_r$ nodos con igual espacio entre ellos, para utilizar el método de líneas. En r = 0 se impone simetría, y en n = R se usa una ecuación algebraica de continuidad de flujo.
+Primero, para resolver el código, en el estanque solo consideramos que hay cambios radiales, para analizar estos cambios se utilizan $n_r$ nodos con igual espacio entre ellos, para utilizar el método de líneas. En r = 0 se impone simetría, y en r = $R_T$ se usa una ecuación algebraica de continuidad de flujo.
 
-Además, se utiliza un sistema DAE donde hay ecuaciones diferenciales para la temperatura de cada nodo, la temperatura de la pared y la densidad del gas; y ecuaciones algebraicas para la presión de cada nodo y la densidad local. 
+Además, se utiliza un sistema DAE donde hay ecuaciones diferenciales para la temperatura de cada nodo, la temperatura de la pared y la densidad media; y ecuaciones algebraicas para la presión y la densidad local. 
 
 EL cambio instaurado fue que $n_a$ ya no es igual a $n_{eq}$ sino que paso a ser una ecuación diferencial, e impacto en otras ecuaciones como el cambio de entalpía.
 
-Para comprobar que el modelo funciona, se evaluó el resultado cuando k es infinito y se comparo con el modelo original. La diferencia en presión fue de 0%. En el balance de masa el error máximo fue de $2x10^{-3}$ %, lo que es muy por debajo del 1%.
+Para comprobar que el modelo funciona, se evaluó el resultado cuando k es infinito y se comparo con el modelo original. La diferencia en presión fue de 0%. En el balance de masa el error máximo fue de $2\cdot10^{-13}$ %, lo que es muy por debajo del 1%.
 
 Se probó como cambiaba la presión y la masa adsrobida para distinta cantidad de nodos. para $n_r$ = 76, 151 y 301 se obtuvo un cambio de presión menor a 0,001% y un cambio en la masa adsorbida menos a 0,0002%.
 
@@ -118,4 +120,4 @@ their application to chromatography. Transactions of the Faraday Society, 51, 15
 https://doi.org/10.1039/TF9555101540
 
 3. Kumar, D., et al. (2012). Thermal Management of On-Board Cryogenic Hydrogen Storage Systems.
-https://www.hydrogen.energy.gov/pdfs/review12/st009 kumar 2012 o.pdf
+https://www.hydrogen.energy.gov/pdfs/review12/st009_kumar_2012_o.pdf
