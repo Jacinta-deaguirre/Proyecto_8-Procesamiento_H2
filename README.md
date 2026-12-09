@@ -5,7 +5,7 @@ Proyecto resistencia a la transferencia de masa (modelo LDF) en HydrogenAdsorpti
 ## Tecnología e impacto en la transición energética
 En Chile, el transporte ya supera a la generación eléctrica como principal emisor de gases de efecto invernadero [1], y a inicios de 2027 Red Movilidad suma su primer bus a hidrógeno [2]. Según Argonne, a 3,6 kilos por minuto hay que preenfriar el gas a 20°C [3], porque la norma SAE J2601 [4] limita el estanque a 85°C, solo optimizar ese prenfriamiento ahorra cerca de 125 mil dólares por punto de carga [5]. Un bus carga unos 35 kilos a 350 bar, si un terminal debe cargar 20 buses en 3 horas con un solo punto de carga, ya son casi 4 kilos por minuto. 
 
-La adsorción en materiales porosos guarda una cantidad de hidrógeno comparable a la compresión, pero a presión mucho más baja y con cinética rápida[6]. 
+El almacenar hidrógeno en materiales porosos por adsorción, guarda una cantidad de hidrógeno que es comparable a la compresión, pero este método es a presión más baja y con cinética rápida [6].
 
 ## Brecha y modificación
 Una alternativa es rellenar el etanque con carbón activado, en un estudio de 2024 guardó 12,6% más hidrógeno que uno vacío [7], pero la adsorción agrega calor, y en un estanque de transporte, enfriarlo durante la carga aumentó en 15% lo almacenado [8], y no sabemos cuánto cambia eso si la adsorción no es instantánea.
@@ -102,3 +102,24 @@ The changes made for the second revision of the article (compression work in the
 [9] Xiao, J., Tong, L., Cossement, D., Bénard, P., & Chahine, R. (2012). CFD simulation for charge–discharge cycle of cryo-adsorptive hydrogen storage on activated carbon. International Journal of Hydrogen Energy, 12th CHEC, 37(17), 12893-12904. https://doi.org/10.1016/j.ijhydene.2012.05.079
 
 [10] Kieraan. (2026). Kieraan/HydrogenAdsorption.jl [Jupyter Notebook]. https://github.com/Kieraan/HydrogenAdsorption.jl (Obra original publicada en 2025)
+
+## Declaración de uso de IA
+Nombre: Jacinta de Aguirre Godoy - Proyecto: P08 - Fecha: 09-12-2026
+
+Marque lo que corresponda:
+- [ ] No usé IA en este proyecto.
+- [x] Usé IA para escribir, depurar o modificar el código.
+- [x] Usé IA para documentar el código (comentarios, docstrings, instrucciones de ejecución).
+- [ ] Usé IA para elaborar o mejorar figuras o el esquema físico.
+- [ ] Usé IA para mejorar la estructura o la redacción del texto (uso desaconsejado; detalle abajo).
+- [ ] Otro uso (detalle abajo).
+
+| Herramienta (nombre y versión) | Para qué se usó | Archivos o secciones afectadas | Cómo verifiqué el resultado |
+|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+a) Solo usé IA para escribir, depurar y documentar el código. Use Claude Opus 5.5
+b) Antes de este proyecto no me manejaba con el uso de GitHub ni había programado en Julia, por lo que el tener la IA como herramienta me permitió entender más rápido que comandos se necesitaban para conectar lo que yo programaba en visual studio code con GitHub, también contribuyó a poder programar de forma correcta las ecuaciones que yo sabía escribir a mano para que en cada nodo se aplicaran los cambios.
+c) La IA era bastante exacta, precisa y especifica con la información que me entregaba, si al preguntar se entregaba un prompt bien especifico sobre lo que se quería y esperaba recibir. Al iniciar el trabajo la IA se confundía con las carpetas de salida, me indicaba un código que guardaba los resultados en outputs/ y esa carpeta después descubrí que esta en .gitignore por lo que no se subían a GitHub. Para solucionarlos, cree dos carpetas nuevas, una llamada verificacion_F3 y otra llamada resultados_F4, estas carpetas si se podían guardar en GitHub.  
