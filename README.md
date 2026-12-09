@@ -35,4 +35,5 @@ Resultados:
 - ldf_convergencia.jl (paso de tiemp)
 - ldf_grid_study-jl (malla)
 - ldf_validacion_analitica.jl (solución analítica)
+
 Guardan los resultados en proyecto_8/verificacion_F3
