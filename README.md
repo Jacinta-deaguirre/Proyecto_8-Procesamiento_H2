@@ -14,7 +14,7 @@ Hay registro de modelos en 1D que permiten probar muchas condiciones de carga, p
 
 El modelo base de HydrogenAdsorption.jl [10] supone equilibrio instantáneo de adsorción (n_a = n_eq(P, T)). En este proyecto se reemplaza por el modelo LDF (∂nₐ/∂t = k * [n_eq(P, T) - n_a]) y se estudia cuánto hidrógeno se alcanza a cargar hasta la presión límite según el tamaño del pellet (k) y el tiempo de llenado. Con k = infinito, da el modelo base.
 
-EL modelo físico, las ecuaciones y los métodos numéricos están en 
+El modelo físico, las ecuaciones y los métodos numéricos están en [modelo.md](modelo.md)
 
 ## Resultado principal
 Cuánto hidrógeno entra depende solo del número N = k * t_carga, en donde con 20 corridas (5 pellets x 4 tiempos) forman una sola curva, por lo que, lo que importa no es k ni su tiempo de carga, sino que, su producto. Con N≥50 el equilibrio sirve ya que se pierde menos del 1%, por lo que suponer equilibrio es válido mientras N sea mayor a 50. Esto se traduce en observar un diámetro máximo de pellet según el tiempo de carga (15,8 mm para 17 min y 6,6 mm para 3 min), para el pellet de 2 mm es valido asumir equilibrio.
