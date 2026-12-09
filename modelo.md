@@ -41,16 +41,23 @@ $n_{eq}(P,T) = n_0 \exp\left[-\left(\frac{RT}{\alpha + \beta T}\right)^{b}\left(
 - Adsorción: 
 $\frac{\partial n_a}{\partial t} = k\left[n_{eq}(P,T) - n_a\right]$
 
-- Balance de masa: 
-$\varepsilon_b V\,\frac{d\overline{\rho}_g}{dt} = \dot{m} - (1-\varepsilon_b)\,\rho_s V M_{H_2}\,\frac{d\overline{n}_a}{dt}$
+- Balance de masa:
 
-- Balance de energía del lecho: 
+$$
+\varepsilon_b V\,\frac{d\overline{\rho}_g}{dt} = \dot{m} - (1-\varepsilon_b)\,\rho_s V M_{H_2}\,\frac{d\overline{n}_a}{dt}
+$$
+
+- Balance de energía del lecho:
+
 $$
 \left[\rho_s(1-\varepsilon_b)\hat{c}_{ps} + \varepsilon_b\rho_g\hat{c}_{pg} + n_a\rho_s(1-\varepsilon_b)M_{H_2}\hat{c}_{vg}\right]\frac{\partial T}{\partial t} = \frac{k_{eff}}{r}\frac{\partial}{\partial r}\left(r\frac{\partial T}{\partial r}\right) + \rho_s(1-\varepsilon_b)\,\Delta H\,\frac{\partial n_a}{\partial t} + \frac{\max(\dot{m},0)}{V}\,\hat{c}_{pg}\left(T_{H_2} - T\right) + \varepsilon_b\,\frac{\partial P}{\partial t}
 $$
 
 - Balance de energía de la pared:
- $m_w\,\hat{c}_{pw}\,\frac{d\overline{T}_w}{dt} = \frac{k_w A_i\left(T(R_T) - \overline{T}_w\right)}{e/2} - A_o\left(\frac{e/2}{k_w} + \frac{1}{h}\right)^{-1}\left(\overline{T}_w - T_\infty\right)$
+
+$$
+m_w\,\hat{c}_{pw}\,\frac{d\overline{T}_w}{dt} = \frac{k_w A_i\left(T(R_T) - \overline{T}_w\right)}{e/2} - A_o\left(\frac{e/2}{k_w} + \frac{1}{h}\right)^{-1}\left(\overline{T}_w - T_\infty\right)
+$$
 
 - Cambio de entalpía:
  $\Delta H = \alpha\left[\ln\left(\frac{n_0}{n_a}\right)\right]^{1/b}$
